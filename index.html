@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trainee MarkSheet</title>
+  <style>
+    :root{
+      --blue1:#1f6fb2;
+      --blue2:#2a86d1;
+      --blue3:#cfe6fb;
+      --line:#2b2b2b;
+      --bg:#f4f7fb;
+    }
+    *{box-sizing:border-box;font-family:Arial, Helvetica, sans-serif;}
+    body{margin:0;background:var(--bg);color:#111;}
+    .topbar{
+      background:#fff;border-bottom:1px solid #c7d6ea;
+      display:flex;align-items:center;gap:14px;
+      padding:10px 18px;
+    }
+    .crest{
+      width:42px;height:42px;border-radius:4px;
+      background:linear-gradient(#f6d16b,#c48d15);
+      border:1px solid #a67c10;
+    }
+    .title{
+      font-size:24px;font-weight:700;color:#0d3b66;
+      flex:1;
+    }
+    .links{font-size:13px;color:#0d3b66;}
+    .links a{color:#0d3b66;text-decoration:none;margin-left:10px;}
+    .nav{
+      background:linear-gradient(#5aa6e6,#2a86d1);
+      border-bottom:1px solid #1f6fb2;
+      padding:0 10px;
+    }
+    .nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;}
+    .nav li{border-right:1px solid rgba(255,255,255,.35);}
+    .nav a{
+      display:block;padding:9px 12px;color:#fff;
+      text-decoration:none;font-size:13px;
+    }
+    .container{max-width:1220px;margin:18px auto;padding:0 14px;}
+    h2{margin:0 0 10px;font-size:28px;}
+    .panel{
+      background:#fff;border:1px solid #aac3df;
+      box-shadow:0 1px 0 rgba(0,0,0,.03);
+    }
+    .panel-h{
+      background:linear-gradient(#e6f2ff,#cfe6fb);
+      padding:8px 10px;border-bottom:1px solid #aac3df;
+      font-weight:700;color:#0d3b66;
+    }
+    .panel-b{padding:12px;}
+    .grid{
+      display:grid;
+      grid-template-columns: 280px 1fr 220px 220px;
+      gap:10px 14px;
+      align-items:center;
+    }
+    label{font-size:13px;font-weight:700;}
+    label .req{color:#c00000;}
+    input, select{
+      width:100%;padding:6px 8px;border:1px solid #8fb0d3;
+      border-radius:2px;background:#fff;
+    }
+    .btnrow{display:flex;gap:10px;justify-content:center;margin-top:10px;}
+    button{
+      background:linear-gradient(#6bb6f0,#2a86d1);
+      border:1px solid #1f6fb2;color:#fff;
+      padding:6px 18px;border-radius:3px;cursor:pointer;
+      font-weight:700;
+    }
+    button.secondary{background:linear-gradient(#f6f6f6,#e3e3e3);color:#333;border-color:#b8b8b8;}
+    .subpanel{margin-top:14px;}
+    .kv{
+      width:100%;
+      border-collapse:collapse;
+      font-size:13px;
+    }
+    .kv td{
+      border-top:1px solid #d6e4f4;
+      padding:8px 10px;
+    }
+    .kv td.k{width:180px;font-weight:700;color:#222;}
+    .kv td.v{color:#111;}
+    .marks{
+      width:100%;border-collapse:collapse;margin-top:10px;font-size:13px;
+    }
+    .marks th, .marks td{
+      border:1px solid var(--line);
+      padding:7px 8px;
+    }
+    .marks th{
+      background:linear-gradient(#e6f2ff,#cfe6fb);
+      text-align:center;
+      font-weight:700;
+    }
+    .marks td:first-child{width:55%;}
+    .footrow{
+      display:flex;justify-content:space-between;gap:12px;
+      padding:10px;border-top:1px solid #d6e4f4;font-size:13px;
+    }
+    .note{padding:10px 12px;font-size:13px;}
+    .muted{color:#555;}
+    @media (max-width: 980px){
+      .grid{grid-template-columns: 1fr;}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="crest" aria-label="Emblem placeholder"></div>
+    <div class="title">Ministry of Skill Development And Entrepreneurship</div>
+    <div class="links">
+      <a href="#">Terms &amp; Conditions</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Support</a>
+      <a href="#">Login</a>
+      <a href="#">FAQ</a>
+      <a href="#">Help</a>
+      <a href="#">SiteMap</a>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">ITI</a></li>
+      <li><a href="#">Trainee</a></li>
+      <li><a href="#">Verification</a></li>
+      <li><a href="#">Instructor</a></li>
+      <li><a href="#">Examiner</a></li>
+      <li><a href="#">Calendar</a></li>
+      <li><a href="#">CFTI</a></li>
+      <li><a href="#">Help</a></li>
+      <li><a href="#">Dashboard</a></li>
+      <li><a href="#">Complaint Tool</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <h2>Trainee MarkSheet</h2>
+
+    <section class="panel">
+      <div class="panel-h">Search Criteria</div>
+      <div class="panel-b">
+        <div class="grid">
+          <label>Roll Number/Registration Number<span class="req">*</span></label>
+          <input value="220931502907" />
+          <label>Exam System<span class="req">*</span></label>
+          <select><option>Annual</option></select>
+
+          <label>Year<span class="req">*</span></label>
+          <select><option>2</option></select>
+          <div></div><div></div>
+        </div>
+
+        <div class="btnrow">
+          <button type="button">Search</button>
+          <button type="button" class="secondary">Clear</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel subpanel">
+      <div class="panel-h">Search Results</div>
+      <div class="panel-b">
+        <table class="kv">
+          <tr>
+            <td class="k">Roll Number:</td><td class="v">00220931502907</td>
+            <td class="k">Trainee Name:</td><td class="v">SUJITH M R</td>
+            <td class="k">Academic Session:</td><td class="v">Aug 2024 (Annual 2)</td>
+          </tr>
+          <tr>
+            <td class="k">Trade Name:</td><td class="v">Electronics Mechanic (NSQF)</td>
+            <td class="k">Exam Session:</td><td class="v">Jul 2024</td>
+            <td class="k"></td><td class="v"></td>
+          </tr>
+          <tr>
+            <td class="k">ITI Code:</td><td class="v">GR29000085</td>
+            <td class="k">ITI Name:</td><td class="v">Govt Industrial Training Institute, Madikeri</td>
+            <td class="k"></td><td class="v"></td>
+          </tr>
+          <tr>
+            <td class="k">Overall Result:</td><td class="v">Pass</td>
+            <td class="k"></td><td class="v"></td>
+            <td class="k"></td><td class="v"></td>
+          </tr>
+        </table>
+
+        <table class="marks" aria-label="Marks table">
+          <thead>
+            <tr>
+              <th>Summative Assessment</th>
+              <th>Max. Marks</th>
+              <th>Min. Pass Marks</th>
+              <th>Marks Secured</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Trade Theory</td><td style="text-align:center">100</td><td style="text-align:center">33</td><td style="text-align:center">44</td></tr>
+            <tr><td>Employability Skills</td><td style="text-align:center">50</td><td style="text-align:center">17</td><td style="text-align:center">40</td></tr>
+            <tr><td>Trade Practical</td><td style="text-align:center">250</td><td style="text-align:center">150</td><td style="text-align:center">215</td></tr>
+            <tr><td>Formative Assessment</td><td style="text-align:center">200</td><td style="text-align:center">120</td><td style="text-align:center">170</td></tr>
+            <tr>
+              <td style="font-weight:700;background:#eaf4ff;">Total</td>
+              <td style="text-align:center;font-weight:700;background:#eaf4ff;">600</td>
+              <td style="text-align:center;font-weight:700;background:#eaf4ff;"></td>
+              <td style="text-align:center;font-weight:700;background:#eaf4ff;">469</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="footrow">
+          <div><b>Result Date:</b> 19-Aug-2024</div>
+          <div class="muted"></div>
+        </div>
+
+        <div class="note">
+          <b>Note:</b>
+          <span class="muted">This is a sample static page. Replace the note text as required.</span>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
